@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+results/models/
+results/probs/
+results/onnx/
+results/logs/
+src/results/
+paper1/
+paper2/
+*.zip
+*.aux
+*.log
+*.bbl
+*.blg
